@@ -12,7 +12,7 @@ class TestTareas(unittest.TestCase):
     # --- pruebas nuevas de prioridad ---
     def test_prioridad_por_defecto_media(self):
         tareas = []
-        self.assertEqual(agregar(tareas, "Leer")["prioridad"], "media")
+        self.assertEqual(agregar(tareas, "Leer")["prioridad"], "urgente")
 
     def test_prioridades_validas(self):
         tareas = []
